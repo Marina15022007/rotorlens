@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>RotorLens · Диагностика насосного контура</title>
+<style>{{STYLE}}</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><svg viewBox="0 0 42 42" width="36" height="36" fill="none" aria-hidden="true">
+<rect x="1" y="1" width="40" height="40" rx="12" fill="#087968"/>
+<g fill="#72f5cf"><path id="blade" d="M21 19C13 20 9 16 10 12Q15 6 24 8Q18 12 21 19"/><use href="#blade" transform="rotate(120 21 21)"/><use href="#blade" transform="rotate(240 21 21)"/></g><circle cx="21" cy="21" r="3" fill="white"/></svg>
+RotorLens</div>
+<nav aria-label="Разделы"><button data-page="main" class="selected"><i data-i="pulse"></i>Мониторинг</button><button data-page="lab"><i data-i="shield"></i>Качество данных</button><button data-page="results"><i data-i="bars"></i>Результаты</button></nav>
+<div class="tools"><button id="open"><i data-i="folder"></i>Открыть CSV</button><button id="help"><i data-i="book"></i>Методика</button></div></div></header>
+<main class="wrap">
+<div id="load">Загрузка записей стенда…</div>
+<section id="main" hidden>
+<div class="titlebar">
+<h1>Насосный контур</h1>
+<div class="actions">
+<label class="select"><i data-i="folder"></i><select id="run" aria-label="Запись"></select></label>
+<label class="select"><i data-i="layers"></i><select id="method" aria-label="Метод"><option value="adaptive">Адаптивный EWMA</option><option value="fixed">EWMA</option><option value="raw">Простой порог</option></select></label>
+<button id="save" class="solid"><i data-i="save"></i>Отчёт</button></div>
+</div>
+<div class="grid">
+<article class="stage">
+<div id="stage" tabindex="0" role="img" aria-label="Условная модель насоса. Поверните мышью или стрелками влево и вправо."></div>
+<svg id="wires" aria-hidden="true"></svg>
+<div class="caption"><i data-i="cube"></i><span>SKAB</span><em></em><span id="file"></span></div>
+<button id="reset" title="Исходный ракурс" aria-label="Исходный ракурс"><i data-i="reset"></i></button>
+<div id="tags"></div>
+<div id="rotate"><i data-i="rotate"></i><span>Потяните, чтобы повернуть</span></div>
+</article>
+<article class="card diagnostic">
+<div class="line"><span id="state"></span><span class="stamp"><i data-i="clock"></i><span id="stamp"></span></span></div>
+<h2 id="finding"></h2>
+<p id="reading"></p>
+<div class="line sub"><b>Отклонения каналов</b><span id="threshold"></span></div>
+<div id="ranking"></div>
+<div class="line bottom"><span id="delay"></span><button class="link" id="jump"></button></div>
+</article>
+</div>
+<article class="card signals">
+<div class="line chartTitle"><div class="inline"><h3>Телеметрия</h3><label class="select slim"><select id="signal" aria-label="Канал"></select></label></div>
+<div class="legend"><span><s></s>Сигнал</span><span><s></s>Оценка</span><label><input id="labels" type="checkbox" checked>Разметка SKAB</label></div></div>
+<div id="plot" role="slider" aria-label="Позиция в записи" aria-valuemin="0" tabindex="0"></div>
+<div class="controls">
+<button class="round" id="play" aria-label="Воспроизвести"><i data-i="play"></i></button>
+<button id="prev" title="Предыдущий отсчёт" aria-label="Предыдущий отсчёт"><i data-i="prev"></i></button>
+<button id="next" title="Следующий отсчёт" aria-label="Следующий отсчёт"><i data-i="next"></i></button>
+<span id="position"></span><label class="select slim"><select id="speed" aria-label="Ускорение воспроизведения"><option>1×</option><option>4×</option><option selected>16×</option><option>60×</option></select></label>
+<span id="quality"></span><button id="gap" class="link" hidden>К разрыву</button></div>
+</article>
+</section>
+<section id="lab" hidden>
+<div class="titlebar"><h1>Качество данных</h1><span class="muted">Контрольные примеры на копии нормальной записи</span></div>
+<div class="grid labgrid">
+<article class="card pad"><h3>Выберите сценарий</h3><div id="examples"></div></article>
+<article class="card pad"><div class="line"><span class="eyebrow">Проверка потока</span><strong id="verdict"></strong></div>
+<h2 id="testName"></h2><p id="testInfo"></p><div id="labplot"></div>
+<div id="labkey"></div><p id="why"></p></article>
+</div>
+<article class="card pad tablewrap"><div class="line"><h3>Показания в момент проверки</h3><span class="muted">Фрагмент · 4 из 8 каналов</span></div>
+<table><thead><tr><th>Отсчёт</th><th>Время</th><th>Вибрация 1, g</th><th>Ток, А</th><th>Напряжение, В</th><th>Расход, л/мин</th><th>Состояние данных</th></tr></thead><tbody id="labrows"></tbody></table>
+</article></section>
+<section id="results" hidden>
+<div class="titlebar"><h1>Результаты проверки</h1>
+<label class="select"><select id="split" aria-label="Подвыборка"><option value="test">Проверка · 23 записи</option><option value="dev">Настройка · 11 записей</option><option value="all">Все 34 эксперимента</option><option value="control">Контроль · без аномалий</option></select></label></div>
+<article class="card pad tablewrap"><div class="line"><h3>Сравнение детекторов</h3><span id="samples"></span></div>
+<table><thead><tr><th>Метод</th><th>F1</th><th>Точность</th><th>Полнота</th><th>FPR</th><th>События</th><th>За 60 с</th><th>Ложные старты</th><th>Медиана задержки</th></tr></thead><tbody id="summary"></tbody></table>
+<p id="conclusion"></p></article>
+<article class="card pad tablewrap">
+<div class="line"><h3>Разбор по записям</h3><label class="select"><select id="detailMethod" aria-label="Метод для разбора"></select></label></div>
+<table><thead><tr><th>Запись</th><th>Эксперимент SKAB</th><th>Старт в событии</th><th>F1</th><th>Ложные старты</th><th>Разрывы</th><th></th></tr></thead><tbody id="details"></tbody></table></article></section>
+<footer><span>RotorLens · Марина Терешкина</span><span>SKAB v0.9 · Локальная демонстрация</span></footer>
+</main>
+<dialog id="upload"><div class="line"><h2>Открыть запись</h2><button id="dismiss" aria-label="Закрыть"><i data-i="x"></i></button></div>
+<p>CSV в формате стенда SKAB. Файл обрабатывается в этом окне, без передачи в сеть. При следующем импорте локальная запись заменится.</p>
+<button id="example" class="link"><i data-i="save"></i>Скачать пример CSV без разметки</button>
+<p>Первые 90 строк данных должны соответствовать нормальной работе. Нужны столбец datetime и восемь датчиков, как в примере. Разделитель — точка с запятой, дробная часть через точку. Метки игнорируются при импорте. Лимит — 20 000 отсчётов, 5 МБ.</p>
+<input type="file" id="csv" accept=".csv,text/csv"><p id="bad" role="alert"></p>
+<button class="solid" id="read">Запустить анализ</button></dialog>
+<dialog id="guide"><div class="line"><h2>Как читать результаты</h2><button id="close" aria-label="Закрыть"><i data-i="x"></i></button></div>
+<p>RotorLens анализирует сохранённую телеметрию восьми датчиков насосного стенда. Геометрия установки и размещение маркеров условны. Демо работает локально и не управляет оборудованием.</p>
+<h3>Быстрый показ</h3><p>Откройте <b>valve1/12</b>, нажмите «К тревоге» и запустите запись. Для сравнения откройте <b>other/6</b> с дисбалансом ротора и <b>other/2</b> с пропуском события. Нажмите на датчик или на строку отклонений, чтобы выбрать график. По шкале времени можно перемещаться мышью и стрелками.</p>
+<h3>От сигнала к тревоге</h3><p>Первые 90 отсчётов каждой записи считаются штатными. Из показаний вычитается опорное значение, разность делится на масштаб с нижней границей для каждого датчика. EWMA сглаживает отклонения с периодом полураспада 4 с. В адаптивном варианте опора медленно обновляется, пока нет признаков отклонения. Простой порог работает без обоих фильтров.</p>
+<p>Оценка равна наибольшему модулю отклонения. Уровень от 2,4 в четырёх последовательных отсчётах открывает тревогу, шесть отсчётов ниже 1,8 закрывают её. Шкала безразмерна. Лидер в текущем кадре может меняться. Разрывы длиннее 5 с сбрасывают быстрый фильтр и тревогу.</p>
+<h3>Графики и метрики</h3><p>Бирюзовая кривая показывает датчик, оранжевая — оценку. Пунктир обозначает порог. Светлая заливка выделяет эталонный интервал SKAB, полоска у нижней оси — активную тревогу. Метки доступны только при разборе. Интервалы без данных оставлены пустыми.</p>
+<p>Точность, полнота, F1 и доля ложноположительных результатов (FPR) рассчитаны по всем отсчётам после прогрева. Событие засчитывается, если внутри интервала началась новая тревога. Задержка считается по времени до первого такого старта. Медиана не включает пропуски. Ложный старт — начало тревоги вне разметки.</p>
+<h3>Ограничения</h3><p>Все данные с одного стенда. Настройка на 11 экспериментах и штатном контроле, проверка на 23 других записях. Аномалия сама по себе не доказывает вмешательство. Повторы и замирание проверены на программно изменённых копиях. Не используйте оценки для автоматического управления.</p>
+<p>Данные — I. D. Katser, V. O. Kozitsin, Skoltech Anomaly Benchmark, 2020. <a href="https://github.com/waico/SKAB" target="_blank" rel="noopener noreferrer">Источник SKAB ↗</a></p>
+<details><summary>Источники и лицензии</summary><pre>{{NOTICE}}</pre></details>
+</dialog>
+<script id="data" type="application/octet-stream">{{DATA}}</script>
+<script>{{THREE}}</script>
+<script>{{MODEL}}</script>
+<script>{{IMPORTER}}</script>
+<script>{{APP}}</script>
+</body></html>

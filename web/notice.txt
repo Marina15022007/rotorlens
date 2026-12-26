@@ -1,0 +1,9 @@
+RotorLens · Independent educational project. No affiliation with Kaspersky.
+Derived data, rounded scores and quality fixtures were prepared for this demo.
+Original measurements: Iurii D. Katser & Vyacheslav O. Kozitsin (2020),
+Skoltech Anomaly Benchmark. DOI 10.34740/KAGGLE/DSV/1693952.
+https://github.com/waico/SKAB/tree/b2c0d46c2971dcbfe71e26087b6d231998bb91c2
+SKAB is distributed under GPL-3.0. Original CSV files and their license
+are included in the companion source package. Synthetic changes to copies
+are confined to the quality checks. Do not use for process control.
+Three.js 0.160.1 and Manrope licenses follow.
