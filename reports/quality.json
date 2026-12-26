@@ -1,0 +1,34 @@
+[
+  {
+    "kind": "repeat",
+    "start": 180,
+    "length": 24,
+    "expected": 185,
+    "actual": 185,
+    "passed": true
+  },
+  {
+    "kind": "frozen",
+    "start": 180,
+    "length": 24,
+    "expected": 185,
+    "actual": 185,
+    "passed": true
+  },
+  {
+    "kind": "gap",
+    "start": 180,
+    "length": 24,
+    "expected": 180,
+    "actual": 180,
+    "passed": true
+  },
+  {
+    "kind": "clean",
+    "start": 180,
+    "length": 24,
+    "expected": null,
+    "actual": null,
+    "passed": true
+  }
+]

@@ -1,0 +1,1474 @@
+{
+  "warmup": 90,
+  "limit": 2.4,
+  "files": {
+    "normal": {
+      "group": "control",
+      "raw": {
+        "tp": 0,
+        "fp": 6741,
+        "tn": 2574,
+        "fn": 0,
+        "delays": [],
+        "false_starts": 1,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 0,
+        "fp": 6722,
+        "tn": 2593,
+        "fn": 0,
+        "delays": [],
+        "false_starts": 1,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 0,
+        "fp": 80,
+        "tn": 9235,
+        "fn": 0,
+        "delays": [],
+        "false_starts": 2,
+        "quality": 0
+      }
+    },
+    "other/1": {
+      "group": "test",
+      "raw": {
+        "tp": 129,
+        "fp": 0,
+        "tn": 467,
+        "fn": 59,
+        "delays": [
+          62
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 126,
+        "fp": 0,
+        "tn": 467,
+        "fn": 62,
+        "delays": [
+          65
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 124,
+        "fp": 0,
+        "tn": 467,
+        "fn": 64,
+        "delays": [
+          67
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "other/2": {
+      "group": "test",
+      "raw": {
+        "tp": 27,
+        "fp": 0,
+        "tn": 306,
+        "fn": 357,
+        "delays": [
+          168
+        ],
+        "false_starts": 0,
+        "quality": 1
+      },
+      "fixed": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 306,
+        "fn": 384,
+        "delays": [
+          null
+        ],
+        "false_starts": 0,
+        "quality": 1
+      },
+      "adaptive": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 306,
+        "fn": 384,
+        "delays": [
+          null
+        ],
+        "false_starts": 0,
+        "quality": 1
+      }
+    },
+    "other/3": {
+      "group": "test",
+      "raw": {
+        "tp": 330,
+        "fp": 13,
+        "tn": 636,
+        "fn": 68,
+        "delays": [
+          72
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 360,
+        "fp": 13,
+        "tn": 636,
+        "fn": 38,
+        "delays": [
+          40
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 649,
+        "fn": 398,
+        "delays": [
+          null
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "other/4": {
+      "group": "test",
+      "raw": {
+        "tp": 350,
+        "fp": 0,
+        "tn": 706,
+        "fn": 45,
+        "delays": [
+          48
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 322,
+        "fp": 0,
+        "tn": 706,
+        "fn": 73,
+        "delays": [
+          55
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 330,
+        "fp": 0,
+        "tn": 706,
+        "fn": 65,
+        "delays": [
+          50
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "other/5": {
+      "group": "dev",
+      "raw": {
+        "tp": 408,
+        "fp": 74,
+        "tn": 581,
+        "fn": 2,
+        "delays": [
+          2
+        ],
+        "false_starts": 1,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 407,
+        "fp": 36,
+        "tn": 619,
+        "fn": 3,
+        "delays": [
+          3
+        ],
+        "false_starts": 1,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 407,
+        "fp": 37,
+        "tn": 618,
+        "fn": 3,
+        "delays": [
+          3
+        ],
+        "false_starts": 1,
+        "quality": 0
+      }
+    },
+    "other/6": {
+      "group": "dev",
+      "raw": {
+        "tp": 398,
+        "fp": 40,
+        "tn": 615,
+        "fn": 4,
+        "delays": [
+          4
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 396,
+        "fp": 15,
+        "tn": 640,
+        "fn": 6,
+        "delays": [
+          6
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 396,
+        "fp": 16,
+        "tn": 639,
+        "fn": 6,
+        "delays": [
+          6
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "other/7": {
+      "group": "dev",
+      "raw": {
+        "tp": 343,
+        "fp": 18,
+        "tn": 635,
+        "fn": 4,
+        "delays": [
+          4
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 342,
+        "fp": 19,
+        "tn": 634,
+        "fn": 5,
+        "delays": [
+          5
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 342,
+        "fp": 19,
+        "tn": 634,
+        "fn": 5,
+        "delays": [
+          5
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "other/8": {
+      "group": "dev",
+      "raw": {
+        "tp": 0,
+        "fp": 27,
+        "tn": 627,
+        "fn": 403,
+        "delays": [
+          null
+        ],
+        "false_starts": 1,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 9,
+        "fp": 23,
+        "tn": 631,
+        "fn": 394,
+        "delays": [
+          4
+        ],
+        "false_starts": 1,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 9,
+        "fp": 56,
+        "tn": 598,
+        "fn": 394,
+        "delays": [
+          4
+        ],
+        "false_starts": 1,
+        "quality": 0
+      }
+    },
+    "other/9": {
+      "group": "dev",
+      "raw": {
+        "tp": 395,
+        "fp": 8,
+        "tn": 645,
+        "fn": 6,
+        "delays": [
+          6
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 392,
+        "fp": 18,
+        "tn": 635,
+        "fn": 9,
+        "delays": [
+          9
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 392,
+        "fp": 17,
+        "tn": 636,
+        "fn": 9,
+        "delays": [
+          9
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "other/10": {
+      "group": "test",
+      "raw": {
+        "tp": 515,
+        "fp": 171,
+        "tn": 480,
+        "fn": 71,
+        "delays": [
+          75
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 510,
+        "fp": 171,
+        "tn": 480,
+        "fn": 76,
+        "delays": [
+          80
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 512,
+        "fp": 171,
+        "tn": 480,
+        "fn": 74,
+        "delays": [
+          78
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "other/11": {
+      "group": "test",
+      "raw": {
+        "tp": 0,
+        "fp": 101,
+        "tn": 548,
+        "fn": 451,
+        "delays": [
+          null
+        ],
+        "false_starts": 1,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 649,
+        "fn": 451,
+        "delays": [
+          null
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 649,
+        "fn": 451,
+        "delays": [
+          null
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "other/12": {
+      "group": "test",
+      "raw": {
+        "tp": 239,
+        "fp": 128,
+        "tn": 521,
+        "fn": 70,
+        "delays": [
+          74
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 236,
+        "fp": 69,
+        "tn": 580,
+        "fn": 73,
+        "delays": [
+          77
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 235,
+        "fp": 63,
+        "tn": 586,
+        "fn": 74,
+        "delays": [
+          78
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "other/13": {
+      "group": "test",
+      "raw": {
+        "tp": 250,
+        "fp": 485,
+        "tn": 83,
+        "fn": 15,
+        "delays": [
+          61
+        ],
+        "false_starts": 2,
+        "quality": 4
+      },
+      "fixed": {
+        "tp": 242,
+        "fp": 477,
+        "tn": 91,
+        "fn": 23,
+        "delays": [
+          64
+        ],
+        "false_starts": 2,
+        "quality": 4
+      },
+      "adaptive": {
+        "tp": 242,
+        "fp": 477,
+        "tn": 91,
+        "fn": 23,
+        "delays": [
+          64
+        ],
+        "false_starts": 2,
+        "quality": 4
+      }
+    },
+    "other/14": {
+      "group": "test",
+      "raw": {
+        "tp": 276,
+        "fp": 32,
+        "tn": 481,
+        "fn": 26,
+        "delays": [
+          27
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 271,
+        "fp": 32,
+        "tn": 481,
+        "fn": 31,
+        "delays": [
+          32
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 271,
+        "fp": 32,
+        "tn": 481,
+        "fn": 31,
+        "delays": [
+          32
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "valve1/0": {
+      "group": "dev",
+      "raw": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 656,
+        "fn": 401,
+        "delays": [
+          null
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 656,
+        "fn": 401,
+        "delays": [
+          null
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 656,
+        "fn": 401,
+        "delays": [
+          null
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "valve1/1": {
+      "group": "dev",
+      "raw": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 653,
+        "fn": 402,
+        "delays": [
+          null
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 305,
+        "fp": 39,
+        "tn": 614,
+        "fn": 97,
+        "delays": [
+          102
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 653,
+        "fn": 402,
+        "delays": [
+          null
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "valve1/2": {
+      "group": "dev",
+      "raw": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 648,
+        "fn": 337,
+        "delays": [
+          null
+        ],
+        "false_starts": 0,
+        "quality": 1
+      },
+      "fixed": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 648,
+        "fn": 337,
+        "delays": [
+          null
+        ],
+        "false_starts": 0,
+        "quality": 1
+      },
+      "adaptive": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 648,
+        "fn": 337,
+        "delays": [
+          null
+        ],
+        "false_starts": 0,
+        "quality": 1
+      }
+    },
+    "valve1/3": {
+      "group": "dev",
+      "raw": {
+        "tp": 333,
+        "fp": 5,
+        "tn": 649,
+        "fn": 71,
+        "delays": [
+          74
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 297,
+        "fp": 0,
+        "tn": 654,
+        "fn": 107,
+        "delays": [
+          67
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 296,
+        "fp": 0,
+        "tn": 654,
+        "fn": 108,
+        "delays": [
+          68
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "valve1/4": {
+      "group": "dev",
+      "raw": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 656,
+        "fn": 349,
+        "delays": [
+          null
+        ],
+        "false_starts": 0,
+        "quality": 1
+      },
+      "fixed": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 656,
+        "fn": 349,
+        "delays": [
+          null
+        ],
+        "false_starts": 0,
+        "quality": 1
+      },
+      "adaptive": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 656,
+        "fn": 349,
+        "delays": [
+          null
+        ],
+        "false_starts": 0,
+        "quality": 1
+      }
+    },
+    "valve1/5": {
+      "group": "dev",
+      "raw": {
+        "tp": 308,
+        "fp": 0,
+        "tn": 661,
+        "fn": 95,
+        "delays": [
+          57
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 310,
+        "fp": 0,
+        "tn": 661,
+        "fn": 93,
+        "delays": [
+          59
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 311,
+        "fp": 0,
+        "tn": 661,
+        "fn": 92,
+        "delays": [
+          59
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "valve1/6": {
+      "group": "test",
+      "raw": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 659,
+        "fn": 405,
+        "delays": [
+          null
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 261,
+        "fp": 0,
+        "tn": 659,
+        "fn": 144,
+        "delays": [
+          86
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 226,
+        "fp": 0,
+        "tn": 659,
+        "fn": 179,
+        "delays": [
+          86
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "valve1/7": {
+      "group": "test",
+      "raw": {
+        "tp": 325,
+        "fp": 0,
+        "tn": 599,
+        "fn": 80,
+        "delays": [
+          57
+        ],
+        "false_starts": 0,
+        "quality": 1
+      },
+      "fixed": {
+        "tp": 306,
+        "fp": 0,
+        "tn": 599,
+        "fn": 99,
+        "delays": [
+          62
+        ],
+        "false_starts": 0,
+        "quality": 1
+      },
+      "adaptive": {
+        "tp": 305,
+        "fp": 0,
+        "tn": 599,
+        "fn": 100,
+        "delays": [
+          63
+        ],
+        "false_starts": 0,
+        "quality": 1
+      }
+    },
+    "valve1/8": {
+      "group": "test",
+      "raw": {
+        "tp": 374,
+        "fp": 172,
+        "tn": 482,
+        "fn": 26,
+        "delays": [
+          27
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 387,
+        "fp": 7,
+        "tn": 647,
+        "fn": 13,
+        "delays": [
+          14
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 388,
+        "fp": 7,
+        "tn": 647,
+        "fn": 12,
+        "delays": [
+          13
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "valve1/9": {
+      "group": "test",
+      "raw": {
+        "tp": 335,
+        "fp": 0,
+        "tn": 656,
+        "fn": 67,
+        "delays": [
+          49
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 324,
+        "fp": 0,
+        "tn": 656,
+        "fn": 78,
+        "delays": [
+          50
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 324,
+        "fp": 0,
+        "tn": 656,
+        "fn": 78,
+        "delays": [
+          50
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "valve1/10": {
+      "group": "test",
+      "raw": {
+        "tp": 327,
+        "fp": 0,
+        "tn": 655,
+        "fn": 74,
+        "delays": [
+          64
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 316,
+        "fp": 0,
+        "tn": 655,
+        "fn": 85,
+        "delays": [
+          67
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 316,
+        "fp": 0,
+        "tn": 655,
+        "fn": 85,
+        "delays": [
+          67
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "valve1/11": {
+      "group": "test",
+      "raw": {
+        "tp": 309,
+        "fp": 93,
+        "tn": 559,
+        "fn": 90,
+        "delays": [
+          61
+        ],
+        "false_starts": 1,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 300,
+        "fp": 77,
+        "tn": 575,
+        "fn": 99,
+        "delays": [
+          62
+        ],
+        "false_starts": 1,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 301,
+        "fp": 73,
+        "tn": 579,
+        "fn": 98,
+        "delays": [
+          62
+        ],
+        "false_starts": 1,
+        "quality": 0
+      }
+    },
+    "valve1/12": {
+      "group": "test",
+      "raw": {
+        "tp": 394,
+        "fp": 32,
+        "tn": 619,
+        "fn": 5,
+        "delays": [
+          5
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 391,
+        "fp": 15,
+        "tn": 636,
+        "fn": 8,
+        "delays": [
+          8
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 390,
+        "fp": 13,
+        "tn": 638,
+        "fn": 9,
+        "delays": [
+          10
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "valve1/13": {
+      "group": "test",
+      "raw": {
+        "tp": 336,
+        "fp": 0,
+        "tn": 651,
+        "fn": 63,
+        "delays": [
+          42
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 335,
+        "fp": 0,
+        "tn": 651,
+        "fn": 64,
+        "delays": [
+          42
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 336,
+        "fp": 0,
+        "tn": 651,
+        "fn": 63,
+        "delays": [
+          42
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "valve1/14": {
+      "group": "test",
+      "raw": {
+        "tp": 338,
+        "fp": 4,
+        "tn": 646,
+        "fn": 61,
+        "delays": [
+          64
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 313,
+        "fp": 0,
+        "tn": 650,
+        "fn": 86,
+        "delays": [
+          64
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 313,
+        "fp": 0,
+        "tn": 650,
+        "fn": 86,
+        "delays": [
+          64
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "valve1/15": {
+      "group": "test",
+      "raw": {
+        "tp": 310,
+        "fp": 19,
+        "tn": 637,
+        "fn": 94,
+        "delays": [
+          57
+        ],
+        "false_starts": 1,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 315,
+        "fp": 0,
+        "tn": 656,
+        "fn": 89,
+        "delays": [
+          58
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 315,
+        "fp": 0,
+        "tn": 656,
+        "fn": 89,
+        "delays": [
+          58
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "valve2/0": {
+      "group": "test",
+      "raw": {
+        "tp": 277,
+        "fp": 18,
+        "tn": 623,
+        "fn": 117,
+        "delays": [
+          125
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 641,
+        "fn": 394,
+        "delays": [
+          null
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 641,
+        "fn": 394,
+        "delays": [
+          null
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "valve2/1": {
+      "group": "test",
+      "raw": {
+        "tp": 250,
+        "fp": 29,
+        "tn": 611,
+        "fn": 83,
+        "delays": [
+          59
+        ],
+        "false_starts": 1,
+        "quality": 1
+      },
+      "fixed": {
+        "tp": 245,
+        "fp": 0,
+        "tn": 640,
+        "fn": 88,
+        "delays": [
+          57
+        ],
+        "false_starts": 0,
+        "quality": 1
+      },
+      "adaptive": {
+        "tp": 241,
+        "fp": 0,
+        "tn": 640,
+        "fn": 92,
+        "delays": [
+          57
+        ],
+        "false_starts": 0,
+        "quality": 1
+      }
+    },
+    "valve2/2": {
+      "group": "test",
+      "raw": {
+        "tp": 297,
+        "fp": 0,
+        "tn": 644,
+        "fn": 98,
+        "delays": [
+          79
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 293,
+        "fp": 0,
+        "tn": 644,
+        "fn": 102,
+        "delays": [
+          76
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 286,
+        "fp": 0,
+        "tn": 644,
+        "fn": 109,
+        "delays": [
+          79
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    },
+    "valve2/3": {
+      "group": "test",
+      "raw": {
+        "tp": 298,
+        "fp": 0,
+        "tn": 510,
+        "fn": 97,
+        "delays": [
+          60
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "fixed": {
+        "tp": 297,
+        "fp": 0,
+        "tn": 510,
+        "fn": 98,
+        "delays": [
+          62
+        ],
+        "false_starts": 0,
+        "quality": 0
+      },
+      "adaptive": {
+        "tp": 297,
+        "fp": 0,
+        "tn": 510,
+        "fn": 98,
+        "delays": [
+          62
+        ],
+        "false_starts": 0,
+        "quality": 0
+      }
+    }
+  },
+  "groups": {
+    "test": {
+      "raw": {
+        "tp": 6286,
+        "fp": 1297,
+        "tn": 12779,
+        "fn": 2522,
+        "false_starts": 6,
+        "quality": 7,
+        "points": 22884,
+        "events": 23,
+        "detected": 21,
+        "within_60s": 10,
+        "median_delay": 61,
+        "precision": 0.828959514703943,
+        "recall": 0.713669391462307,
+        "f1": 0.7670062839363065,
+        "fpr": 0.09214265416311453
+      },
+      "fixed": {
+        "tp": 6150,
+        "fp": 861,
+        "tn": 13215,
+        "fn": 2658,
+        "false_starts": 3,
+        "quality": 7,
+        "points": 22884,
+        "events": 23,
+        "detected": 20,
+        "within_60s": 9,
+        "median_delay": 62.0,
+        "precision": 0.8771929824561403,
+        "recall": 0.6982288828337875,
+        "f1": 0.7775459890005689,
+        "fpr": 0.061167945439045183
+      },
+      "adaptive": {
+        "tp": 5752,
+        "fp": 836,
+        "tn": 13240,
+        "fn": 3056,
+        "false_starts": 3,
+        "quality": 7,
+        "points": 22884,
+        "events": 23,
+        "detected": 19,
+        "within_60s": 8,
+        "median_delay": 62,
+        "precision": 0.8731026108075288,
+        "recall": 0.6530426884650318,
+        "f1": 0.7472070667705898,
+        "fpr": 0.05939187269110543
+      }
+    },
+    "dev": {
+      "raw": {
+        "tp": 2185,
+        "fp": 172,
+        "tn": 7026,
+        "fn": 2074,
+        "false_starts": 2,
+        "quality": 2,
+        "points": 11457,
+        "events": 11,
+        "detected": 6,
+        "within_60s": 5,
+        "median_delay": 5.0,
+        "precision": 0.9270258803563852,
+        "recall": 0.5130312279877906,
+        "f1": 0.6605199516324063,
+        "fpr": 0.02389552653514865
+      },
+      "fixed": {
+        "tp": 2458,
+        "fp": 150,
+        "tn": 7048,
+        "fn": 1801,
+        "false_starts": 2,
+        "quality": 2,
+        "points": 11457,
+        "events": 11,
+        "detected": 8,
+        "within_60s": 6,
+        "median_delay": 7.5,
+        "precision": 0.9424846625766872,
+        "recall": 0.5771307818736793,
+        "f1": 0.7158875782728994,
+        "fpr": 0.020839121978327314
+      },
+      "adaptive": {
+        "tp": 2153,
+        "fp": 145,
+        "tn": 7053,
+        "fn": 2106,
+        "false_starts": 2,
+        "quality": 2,
+        "points": 11457,
+        "events": 11,
+        "detected": 7,
+        "within_60s": 6,
+        "median_delay": 6,
+        "precision": 0.9369016536118364,
+        "recall": 0.5055177271660014,
+        "f1": 0.6567027604087236,
+        "fpr": 0.020144484579049736
+      }
+    },
+    "all": {
+      "raw": {
+        "tp": 8471,
+        "fp": 1469,
+        "tn": 19805,
+        "fn": 4596,
+        "false_starts": 8,
+        "quality": 9,
+        "points": 34341,
+        "events": 34,
+        "detected": 27,
+        "within_60s": 15,
+        "median_delay": 59,
+        "precision": 0.8522132796780684,
+        "recall": 0.6482742787173796,
+        "f1": 0.7363845786065111,
+        "fpr": 0.0690514242737614
+      },
+      "fixed": {
+        "tp": 8608,
+        "fp": 1011,
+        "tn": 20263,
+        "fn": 4459,
+        "false_starts": 5,
+        "quality": 9,
+        "points": 34341,
+        "events": 34,
+        "detected": 28,
+        "within_60s": 15,
+        "median_delay": 58.5,
+        "precision": 0.894895519284749,
+        "recall": 0.6587587051350731,
+        "f1": 0.7588821299479855,
+        "fpr": 0.04752279778132932
+      },
+      "adaptive": {
+        "tp": 7905,
+        "fp": 981,
+        "tn": 20293,
+        "fn": 5162,
+        "false_starts": 5,
+        "quality": 9,
+        "points": 34341,
+        "events": 34,
+        "detected": 26,
+        "within_60s": 14,
+        "median_delay": 58.5,
+        "precision": 0.8896016205266711,
+        "recall": 0.604959057166909,
+        "f1": 0.7201749191454471,
+        "fpr": 0.04611262574034032
+      }
+    },
+    "control": {
+      "raw": {
+        "tp": 0,
+        "fp": 6741,
+        "tn": 2574,
+        "fn": 0,
+        "false_starts": 1,
+        "quality": 0,
+        "points": 9315,
+        "events": 0,
+        "detected": 0,
+        "within_60s": 0,
+        "median_delay": null,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.7236714975845411
+      },
+      "fixed": {
+        "tp": 0,
+        "fp": 6722,
+        "tn": 2593,
+        "fn": 0,
+        "false_starts": 1,
+        "quality": 0,
+        "points": 9315,
+        "events": 0,
+        "detected": 0,
+        "within_60s": 0,
+        "median_delay": null,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.7216317767042405
+      },
+      "adaptive": {
+        "tp": 0,
+        "fp": 80,
+        "tn": 9235,
+        "fn": 0,
+        "false_starts": 2,
+        "quality": 0,
+        "points": 9315,
+        "events": 0,
+        "detected": 0,
+        "within_60s": 0,
+        "median_delay": null,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.008588298443370907
+      }
+    }
+  }
+}
