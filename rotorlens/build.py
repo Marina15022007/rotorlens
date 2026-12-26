@@ -91,9 +91,13 @@ def build(dest: Path):
     payload = prepare(report, runs)
     reports = ROOT / "reports"
     reports.mkdir(exist_ok=True)
-    (reports / "metrics.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    (reports / "metrics.json").write_text(
+        json.dumps(report, indent=2) + "\n", encoding="utf-8", newline="\n"
+    )
     checks = [{k: v for k, v in c.items() if k != "frames"} for c in payload["checks"]]
-    (reports / "quality.json").write_text(json.dumps(checks, indent=2) + "\n", encoding="utf-8")
+    (reports / "quality.json").write_text(
+        json.dumps(checks, indent=2) + "\n", encoding="utf-8", newline="\n"
+    )
     if not all(c["passed"] for c in checks):
         raise ValueError("Quality regression")
     with (reports / "runs.csv").open("w", newline="", encoding="utf-8") as out:
